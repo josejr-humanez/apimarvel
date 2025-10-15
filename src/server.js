@@ -29,6 +29,8 @@ app.use("/api/usuarios", userRoutes);
 // Rutas de películas
 app.use("/api/peliculas", peliculasRoutes);
 
+
+
 app.listen(PORT, () => {
   console.log(`✅ Servidor corriendo en http://localhost:${PORT}`);
 });
